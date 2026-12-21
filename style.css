@@ -1,1 +1,74 @@
-h
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #cfb8f1;
+    text-align: center;
+    padding: 8px;
+    min-height: 100vh;
+}
+
+h1{
+    background-color: #9567b9;
+    color: white;
+}
+
+button {
+    color:white;
+    font-size: 16px;
+    background-color: #9567b9;
+    border: 1px solid #604d6f;
+    border-radius: 4px;
+    margin: 4px;
+    padding: 8px;
+}
+
+button:hover {
+    background-color: #b685dc;
+}
+
+button:focus {
+   border: 1px solid #ddcef4;
+}
+
+.outline {
+    background: transparent;
+    color: inherit;
+}
+
+.tree {
+    display: flex;
+    justify-content: center;
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+
+#treeImg {
+    display: block;
+    max-width: 80vw;
+    height: auto;
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+
+#tree.placing .gift {
+    pointer-events: none;
+}
