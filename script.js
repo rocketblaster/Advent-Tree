@@ -12,7 +12,7 @@ const firebaseConfig = {
 firebase.initializeApp(firebaseConfig);
 const notebook = firebase.database().ref("gifts");
 
-const tree = document.getElementById("treeImg");
+const tree = document.getElementById("tree");
 const count = document.getElementById("count");
 const hint = document.getElementById("hint");
 const hangButton = document.getElementById("hangButton");
@@ -46,7 +46,7 @@ function showGift(gift) {
     image.addEventListener("click", function () {
         readGift.src = gift.picture;
         readMessage.textContent = gift.message;
-        readName.textContent = "from " + gift.name;
+        readName.textContent = "Name: " + gift.name;
         readBox.showModal();
     });
  

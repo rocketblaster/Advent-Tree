@@ -38,18 +38,15 @@ button:focus {
     color: inherit;
 }
 
-.tree {
+#tree {
     display: flex;
     justify-content: center;
-}
-
-#tree {
     position: relative;
     width: fit-content;
     margin: 16px auto;
 }
 
-#treeImg {
+#treeImage {
     display: block;
     max-width: 80vw;
     height: auto;
@@ -64,11 +61,11 @@ button:focus {
     width: 10%;
     transform: translate(-50%, -50%);
 }
-
+ 
 .gift:hover {
     transform: translate(-50%, -50%) scale(1.2);
 }
-
+ 
 #tree.placing .gift {
     pointer-events: none;
 }
