@@ -1,4 +1,4 @@
-![Preview](attachments/preview.png)
+![Preview](preview.png)
 
 # Advent Tree
 
