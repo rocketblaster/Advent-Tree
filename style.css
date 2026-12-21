@@ -72,3 +72,45 @@ button:focus {
 #tree.placing .gift {
     pointer-events: none;
 }
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 300px;
+    height: 300px;
+    padding: 4px;
+    object-fit: contain;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+    max-width: 1000px;
+    max-height: 720px;
+}
+
+#picker input:checked + img {
+    border-color: #ff8e92;
+    background: #fed9ff;
+}
+
+input, textarea {
+    border: 2px solid #604d6f;
+    border-radius: 8px;
+}
+
+dialog {
+    border-radius: 8px;
+    border: 2px solid #604d6f;
+}
+
+.controls {
+    margin: 8px;
+}

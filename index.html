@@ -8,7 +8,7 @@
 </head>
 <body>
     <h1>Send me a message here!</h1>
-    <p id="count">0 messages</p>
+    <p id="count">0 gifts</p>
     <p>Let me know how your day was? Something good?</p>
     <p id="hint" hidden>Tap the tree to where you wanna place your item</p>
     <div class="tree">
@@ -22,9 +22,9 @@
 
             <p>Pick a gift to send:</p>
             <div id="picker">
-                <label><input type="something" name="gift" value="attachments/gift1.png" checked><img src="attachments/gift1.png" alt="present"></label>
-                <label><input type="something" name="gift" value="attachments/gift2.png"><img src="attachments/gift2.png" alt="postcard"></label>
-                <label><input type="something" name="gift" value="attachments/gift2.png"><img src="attachments/gift3.png" alt="cookie"></label>
+                <label><input type="radio" name="gift" value="attachments/gift1.png" checked><img src="attachments/gift1.png" alt="present"></label>
+                <label><input type="radio" name="gift" value="attachments/gift2.png"><img src="attachments/gift2.png" alt="postcard"></label>
+                <label><input type="radio" name="gift" value="attachments/gift2.png"><img src="attachments/gift3.png" alt="cookie"></label>
             </div>
 
             <label for="nameInput">Name</label>
@@ -32,8 +32,10 @@
             
             <label for="messageInput">Message</label>
             <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+            <div class="controls">
             <button type="submit">Confirm to hang the gift</button>
             <button type="button" id="cancelForm" class="outline">Cancel gift</button>
+            </div>
         </form>
     </dialog>
 
